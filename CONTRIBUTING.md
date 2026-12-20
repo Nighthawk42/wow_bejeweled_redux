@@ -20,8 +20,8 @@ All clients are served from the single `main` branch and a single package:
 
 | Client | Interface | Status |
 |---|---|---|
-| **Retail** (Midnight) | `120100` | Supported |
-| **WoW Forever** | `16001` | Supported (beta client) |
+| **Retail** (Midnight) | `120107` | Supported |
+| **WoW Forever** | `16001` | Supported |
 | **Mists of Pandaria Classic** | `50504` | Supported |
 | **Titan Reforged** (Wrath) | `38002` | Supported |
 | **TBC Anniversary** | `20506` | Supported |

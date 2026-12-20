@@ -81,7 +81,7 @@ Open an image together with its guide from `art/guides/`, and keep to these rule
 The `.toc` file must have the same name as the folder:
 
 ```
-## Interface: 120100, 50504, 20506, 11509, 38002, 16001
+## Interface: 120107, 50504, 20506, 11509, 38002, 16001
 ## Title: Bejeweled Redux - My Pack
 ## Notes: What your pack changes.
 ## Author: Your name

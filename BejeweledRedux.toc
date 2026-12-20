@@ -1,6 +1,6 @@
-## Interface: 120100, 50504, 20506, 11509, 38002, 16001
+## Interface: 120107, 50504, 20506, 11509, 38002, 16001
 ## Title: Bejeweled Redux
-## Version: 1.0.0
+## Version: 1.0.1
 ## Notes: The popular game Bejeweled, rebuilt for modern World of Warcraft!
 ## Author: Nighthawk42 (original game by PopCap Games, Inc.)
 ## X-Website: https://github.com/Nighthawk42/wow_bejeweled_redux

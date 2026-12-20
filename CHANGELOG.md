@@ -2,6 +2,11 @@
 
 All notable changes to Bejeweled Redux. Versions follow [Semantic Versioning](https://semver.org/) and are independent of WoW client versions.
 
+## [1.0.1] - 2026-12-20
+
+- **Current clients**: Updated for Retail 12.1.7. WoW Forever is no longer marked as a beta client. The texture packs are updated to match.
+- **Libraries**: The download includes the latest Ace3, LibDataBroker and LibDBIcon.
+
 ## [1.0.0] - 2026-10-21
 
 - **Bejeweled Redux**: First release as its own addon (`BejeweledRedux`) and repository. It can be installed alongside the original Bejeweled; `/bejredux` always opens this one.
